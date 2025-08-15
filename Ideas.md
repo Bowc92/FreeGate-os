@@ -1,0 +1,3 @@
+- Add mobile companion app
+- Cloud relay option
+- Health checks & alerts
